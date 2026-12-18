@@ -4,6 +4,8 @@ A React movie search app that queries the OMDb API and shows details for each ti
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![License: MIT](https://img.shields.io/badge/License-MIT-7F5AF0?style=flat-square)
 
+**Live demo:** https://muneeb759.github.io/MovieApp/
+
 ## Features
 
 - Search movies by title
